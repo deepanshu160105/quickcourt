@@ -1,9 +1,5 @@
 # 🏆 QuickCourt – Local Sports Booking Platform
 
-### DEMO VIDEO link
-https://drive.google.com/file/d/1IDYlBv8OFWsvW4taal0nMkaY8F6nGBJr/view?usp=sharing
-
-
 **QuickCourt** is a **comprehensive local sports booking platform** that connects **players** with **facility owners** in a single, seamless ecosystem.
 
 - **Players** can discover nearby sports venues, book slots, join community games, and leave feedback — all through an integrated booking system.
